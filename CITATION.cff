@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+type: software
+title: "LabelFlip MoE and digit recognition in dEngine"
+version: "1.0.0"
+message: >-
+  Please cite this software when you use the models, analysis or figures.
+  Cite the original dEngine research separately when you build on its methods.
+authors:
+  - family-names: Rodriguez
+    given-names: Dillon
+    alias: flipcyde101
+repository-code: "https://github.com/flipcyde101/dengine-labelflip-moe"
+license: MIT
+abstract: >-
+  An independent study of digit recognition when training images resemble 4s
+  but carry 9 labels. The software compares six decentralized learning runs
+  and separately reconstructs a matched experiment with 480 model fits.
+  The accompanying results and figures have separate reuse terms.
+keywords:
+  - decentralized learning
+  - mixture of experts
+  - label noise
+  - MNIST
+  - reproducibility
+references:
+  - type: conference-paper
+    title: "The Built-In Robustness of Decentralized Federated Averaging to Bad Data"
+    authors:
+      - family-names: Sabella
+        given-names: Samuele
+      - family-names: Boldrini
+        given-names: Chiara
+      - family-names: Valerio
+        given-names: Lorenzo
+      - family-names: Passarella
+        given-names: Andrea
+      - family-names: Conti
+        given-names: Marco
+    year: 2025
+    collection-title: "2025 International Joint Conference on Neural Networks (IJCNN)"
+    doi: "10.1109/IJCNN64981.2025.11229161"
+    url: "https://arxiv.org/abs/2502.18097"

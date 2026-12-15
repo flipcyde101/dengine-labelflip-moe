@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="650" viewBox="0 0 1140 650" role="img" aria-labelledby="title desc">
+<title id="title">How often did each model recognize real 4s?</title>
+<desc id="desc">Digit 4 recall, in order for the entire network, ten leaves and the hub. Most 9s at the hub, CNN 93.0%, 75.9%, 0.0%. Most 9s at the hub, Dense 97.1%, 98.3%, &lt;0.1%. Most 9s at the hub, Routed 97.1%, 97.7%, &lt;0.1%. 9s spread evenly, CNN 53.5%, 50.7%, 60.7%. 9s spread evenly, Dense 51.8%, 48.4%, 46.7%. 9s spread evenly, Routed 52.3%, 49.3%, 49.3%.</desc>
+<g font-family="Arial, Helvetica, sans-serif" font-size="20">
+<rect x="0" y="0" width="1140.0000" height="650" rx="0" fill="#FFFFFF"/>
+<path d="M0 2 L1140 2" stroke="#102C42" stroke-width="4"/>
+<text x="30" y="40" text-anchor="start" fill="#007366" font-size="18" font-weight="700">01     NETWORK EXPERIMENT</text>
+<text x="1110" y="40" text-anchor="end" fill="#41596A" font-size="18" font-weight="400">MNIST    /    Seed 123</text>
+<text x="30" y="88" text-anchor="start" fill="#102C42" font-size="34" font-weight="700">How often did each model recognize real 4s?</text>
+<text x="30" y="125" text-anchor="start" fill="#41596A" font-size="21" font-weight="400">Recall after local training, averaged over rounds 900 to 999. Each bar runs from 0% to 100%.</text>
+<text x="188" y="176" text-anchor="start" fill="#205789" font-size="23" font-weight="700">All 50 participants</text>
+<text x="505" y="176" text-anchor="start" fill="#007366" font-size="23" font-weight="700">10 leaves</text>
+<text x="822" y="176" text-anchor="start" fill="#AB4325" font-size="23" font-weight="700">Hub</text>
+<path d="M30 191 L1110 191" stroke="#D3DFE4" stroke-width="1"/>
+<text x="30" y="222" text-anchor="start" fill="#102C42" font-size="21" font-weight="700">Most 9s at the hub</text>
+<text x="30" y="264" text-anchor="start" fill="#102C42" font-size="22" font-weight="400">CNN</text>
+<rect x="188" y="249" width="198.0000" height="14" rx="0" fill="#E6EDF1"/>
+<rect x="188" y="249" width="184.1132" height="14" rx="0" fill="#205789"/>
+<text x="476" y="264" text-anchor="end" fill="#102C42" font-size="22" font-weight="700">93.0%</text>
+<rect x="505" y="249" width="198.0000" height="14" rx="0" fill="#E6EDF1"/>
+<rect x="505" y="249" width="150.3215" height="14" rx="0" fill="#007366"/>
+<text x="793" y="264" text-anchor="end" fill="#102C42" font-size="22" font-weight="700">75.9%</text>
+<rect x="822" y="249" width="198.0000" height="14" rx="0" fill="#E6EDF1"/>
+<rect x="822" y="249" width="0.0000" height="14" rx="0" fill="#AB4325"/>
+<text x="1110" y="264" text-anchor="end" fill="#102C42" font-size="22" font-weight="700">0.0%</text>
+<text x="30" y="306" text-anchor="start" fill="#102C42" font-size="22" font-weight="400">Dense</text>
+<rect x="188" y="291" width="198.0000" height="14" rx="0" fill="#E6EDF1"/>
+<rect x="188" y="291" width="192.3294" height="14" rx="0" fill="#205789"/>
+<text x="476" y="306" text-anchor="end" fill="#102C42" font-size="22" font-weight="700">97.1%</text>
+<rect x="505" y="291" width="198.0000" height="14" rx="0" fill="#E6EDF1"/>
+<rect x="505" y="291" width="194.7197" height="14" rx="0" fill="#007366"/>
+<text x="793" y="306" text-anchor="end" fill="#102C42" font-size="22" font-weight="700">98.3%</text>
+<rect x="822" y="291" width="198.0000" height="14" rx="0" fill="#E6EDF1"/>
+<rect x="822" y="291" width="0.0022" height="14" rx="0" fill="#AB4325"/>
+<text x="1110" y="306" text-anchor="end" fill="#102C42" font-size="22" font-weight="700">&lt;0.1%</text>
+<text x="30" y="348" text-anchor="start" fill="#102C42" font-size="22" font-weight="400">Routed</text>
+<rect x="188" y="333" width="198.0000" height="14" rx="0" fill="#E6EDF1"/>
+<rect x="188" y="333" width="192.1961" height="14" rx="0" fill="#205789"/>
+<text x="476" y="348" text-anchor="end" fill="#102C42" font-size="22" font-weight="700">97.1%</text>
+<rect x="505" y="333" width="198.0000" height="14" rx="0" fill="#E6EDF1"/>
+<rect x="505" y="333" width="193.4789" height="14" rx="0" fill="#007366"/>
+<text x="793" y="348" text-anchor="end" fill="#102C42" font-size="22" font-weight="700">97.7%</text>
+<rect x="822" y="333" width="198.0000" height="14" rx="0" fill="#E6EDF1"/>
+<rect x="822" y="333" width="0.0888" height="14" rx="0" fill="#AB4325"/>
+<text x="1110" y="348" text-anchor="end" fill="#102C42" font-size="22" font-weight="700">&lt;0.1%</text>
+<path d="M30 374 L1110 374" stroke="#D3DFE4" stroke-width="1"/>
+<text x="30" y="416" text-anchor="start" fill="#102C42" font-size="21" font-weight="700">9s spread evenly</text>
+<text x="30" y="458" text-anchor="start" fill="#102C42" font-size="22" font-weight="400">CNN</text>
+<rect x="188" y="443" width="198.0000" height="14" rx="0" fill="#E6EDF1"/>
+<rect x="188" y="443" width="105.8349" height="14" rx="0" fill="#205789"/>
+<text x="476" y="458" text-anchor="end" fill="#102C42" font-size="22" font-weight="700">53.5%</text>
+<rect x="505" y="443" width="198.0000" height="14" rx="0" fill="#E6EDF1"/>
+<rect x="505" y="443" width="100.3651" height="14" rx="0" fill="#007366"/>
+<text x="793" y="458" text-anchor="end" fill="#102C42" font-size="22" font-weight="700">50.7%</text>
+<rect x="822" y="443" width="198.0000" height="14" rx="0" fill="#E6EDF1"/>
+<rect x="822" y="443" width="120.0941" height="14" rx="0" fill="#AB4325"/>
+<text x="1110" y="458" text-anchor="end" fill="#102C42" font-size="22" font-weight="700">60.7%</text>
+<text x="30" y="500" text-anchor="start" fill="#102C42" font-size="22" font-weight="400">Dense</text>
+<rect x="188" y="485" width="198.0000" height="14" rx="0" fill="#E6EDF1"/>
+<rect x="188" y="485" width="102.6275" height="14" rx="0" fill="#205789"/>
+<text x="476" y="500" text-anchor="end" fill="#102C42" font-size="22" font-weight="700">51.8%</text>
+<rect x="505" y="485" width="198.0000" height="14" rx="0" fill="#E6EDF1"/>
+<rect x="505" y="485" width="95.7858" height="14" rx="0" fill="#007366"/>
+<text x="793" y="500" text-anchor="end" fill="#102C42" font-size="22" font-weight="700">48.4%</text>
+<rect x="822" y="485" width="198.0000" height="14" rx="0" fill="#E6EDF1"/>
+<rect x="822" y="485" width="92.3697" height="14" rx="0" fill="#AB4325"/>
+<text x="1110" y="500" text-anchor="end" fill="#102C42" font-size="22" font-weight="700">46.7%</text>
+<text x="30" y="542" text-anchor="start" fill="#102C42" font-size="22" font-weight="400">Routed</text>
+<rect x="188" y="527" width="198.0000" height="14" rx="0" fill="#E6EDF1"/>
+<rect x="188" y="527" width="103.5942" height="14" rx="0" fill="#205789"/>
+<text x="476" y="542" text-anchor="end" fill="#102C42" font-size="22" font-weight="700">52.3%</text>
+<rect x="505" y="527" width="198.0000" height="14" rx="0" fill="#E6EDF1"/>
+<rect x="505" y="527" width="97.6451" height="14" rx="0" fill="#007366"/>
+<text x="793" y="542" text-anchor="end" fill="#102C42" font-size="22" font-weight="700">49.3%</text>
+<rect x="822" y="527" width="198.0000" height="14" rx="0" fill="#E6EDF1"/>
+<rect x="822" y="527" width="97.5927" height="14" rx="0" fill="#AB4325"/>
+<text x="1110" y="542" text-anchor="end" fill="#102C42" font-size="22" font-weight="700">49.3%</text>
+<path d="M30 568 L1110 568" stroke="#D3DFE4" stroke-width="1"/>
+<text x="30" y="604" text-anchor="start" fill="#41596A" font-size="20" font-weight="400">The ten leaves connect only to the hub. Both groups are part of the 50-participant average.</text>
+<text x="30" y="632" text-anchor="start" fill="#41596A" font-size="20" font-weight="400">Each setup used one run per model. The network runs have no clean comparison runs.</text>
+</g>
+</svg>
