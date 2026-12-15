@@ -15,6 +15,7 @@ Use Python 3.13 from the root of a checkout or extracted source archive. The ana
 1. Run `python analyze.py` to verify five result files and print the network table, final expert shares and matched comparison.
 2. Run `python analyze.py --json` for schema version 1. Expect six network rows and a summary of 480 fits.
 3. Run `python build_figures.py --check` to verify both charts against those measurements. Success returns exit code 0.
+4. For four optional [figure tests](tests/test_figures.py), run `python -m unittest discover -s tests -v`. These check both cutoffs, the saved figures and recovery from a stale file.
 
 A missing or damaged result file returns exit code 2. The JSON command reports `invalid_input` on standard error. The figure check reports `figure_error`. Restore files from the same revision and retry. Preserve the original measurements and hashes. The [methods](METHODS.md) explain how to regenerate the figures or run the optional model checks.
 
