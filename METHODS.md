@@ -33,7 +33,7 @@ The shared holdout and possible overlap among training cohorts limit generalizat
 
 ## Optional local checks with dEngine
 
-The [offline analysis](analyze.py) uses the Python standard library. Only the driver and its tests require dEngine and its dependencies. Use Git, an unused sibling path named dengine-reference and a fresh Python 3.13 environment with network access for installation. Set LABELFLIP_ROUTED_DATA to the local directory containing MNIST/raw before running the tests. The original network environment used PyTorch 2.11.0 and torchvision 0.26.0. Matching these versions alone does not guarantee identical training.
+The [offline analysis](analyze.py) uses the Python standard library. Only the driver and its tests require dEngine and its dependencies. Use Git, an unused sibling path named `dengine-reference` and a fresh Python 3.13 environment with network access for installation. Set `LABELFLIP_ROUTED_DATA` to the local directory containing `MNIST/raw` before running the tests. The original network environment used PyTorch 2.11.0 and torchvision 0.26.0. Matching these versions alone does not guarantee identical training.
 
 ```sh
 git clone https://github.com/DecentralizedLearning/dEngine.git ../dengine-reference
@@ -42,7 +42,7 @@ python -m pip install -e ../dengine-reference pytest
 python -m pytest examples/LabelFlipRouted/tests -q
 ```
 
-Set `LABELFLIP_ROUTED_DATA` to the local directory containing `MNIST/raw` for the data-dependent tests. They skip when those files are absent. With data present, expect all 22 tests to pass. Use a fresh output location for a single setup check. The example below assumes the dataset is under `data/MNIST/raw`.
+Tests that need MNIST skip when the raw data folder is absent. With data present, expect all 22 tests to pass. Use a fresh output location for a single setup check. The example below assumes the dataset is under `data/MNIST/raw`.
 
 ```sh
 python examples/LabelFlipRouted/main.py --arm sparse --setup unbalanced --rounds 1 --seed 123 --sanity_check --dataset_directory data --output_directory outputs/check
