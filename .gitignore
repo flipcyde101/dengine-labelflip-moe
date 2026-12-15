@@ -1,0 +1,21 @@
+# Keep raw inputs, new run products and workstation state local.
+.scratch/
+.local-evidence/
+.venv/
+.env
+.env.*
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.log
+data/
+datasets/
+runs/
+logs/
+outputs/
+*.np[yz]
+*.pt
+*.pth
+*.pem
+*.key
+*.sqlite*
