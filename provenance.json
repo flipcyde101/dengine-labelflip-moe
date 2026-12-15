@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "upstream": "https://github.com/DecentralizedLearning/dEngine",
+  "base_commit": "e123dcc472fd015ccf60e14de30c02092e559af7",
+  "local_study_commit": "89346574702f83f0454039204935dd590fe85e87",
+  "files": {
+    "examples/LabelFlipRouted/__init__.py": {
+      "source": "examples/LabelFlipRouted/__init__.py",
+      "commit": "89346574702f83f0454039204935dd590fe85e87",
+      "sha256": "f9d8f1df3349bee83ae364c36d3d75ae275e894e93d8e79967d7fcb4c97d4e48"
+    },
+    "examples/LabelFlipRouted/engine.py": {
+      "source": "examples/LabelFlipRouted/engine.py",
+      "commit": "89346574702f83f0454039204935dd590fe85e87",
+      "sha256": "79e24b8271964036d744b62173bbbbac3ec54070ce625c775a8cd0ec9fa49064"
+    },
+    "examples/LabelFlipRouted/main.py": {
+      "source": "examples/LabelFlipRouted/main.py",
+      "commit": "89346574702f83f0454039204935dd590fe85e87",
+      "sha256": "8cac884f27d5f256462ccaed62f112fbebc740873bf0671ca458399025f51046"
+    },
+    "examples/LabelFlipRouted/models.py": {
+      "source": "examples/LabelFlipRouted/models.py",
+      "commit": "89346574702f83f0454039204935dd590fe85e87",
+      "sha256": "1e9bdb79e8db8acba3a207454ec5ad2d7c4d66af873d6d6ebfb6032e8101c4a3"
+    },
+    "examples/LabelFlipRouted/routing.py": {
+      "source": "examples/LabelFlipRouted/routing.py",
+      "commit": "89346574702f83f0454039204935dd590fe85e87",
+      "sha256": "6d0498f2ed47b7651a4793d7b451e0fe6fecacfbe97442c3d5cb48751a4d95dc"
+    },
+    "examples/LabelFlipRouted/tests/conftest.py": {
+      "source": "examples/LabelFlipRouted/tests/conftest.py",
+      "commit": "89346574702f83f0454039204935dd590fe85e87",
+      "sha256": "306f4a778adff6d7acd9be3d2c07fe85edb24d14cf1274deef6dde0d9d4d67cc"
+    },
+    "examples/LabelFlipRouted/tests/test_routed.py": {
+      "source": "examples/LabelFlipRouted/tests/test_routed.py",
+      "commit": "89346574702f83f0454039204935dd590fe85e87",
+      "sha256": "19884f61a85ba7f4cd221ad0c504425c2b8d611205e41464540f9d0157d63f33"
+    },
+    "examples/LabelFlip/main.py": {
+      "source": "examples/LabelFlip/main.py",
+      "commit": "e123dcc472fd015ccf60e14de30c02092e559af7",
+      "sha256": "8c914dc8964fdc9b80d6a1681c4715255acc72c2a4bbeaa8a65fe5026d87450e"
+    },
+    "examples/LabelFlip/corruption.py": {
+      "source": "examples/LabelFlip/corruption.py",
+      "commit": "e123dcc472fd015ccf60e14de30c02092e559af7",
+      "sha256": "37bc40c0a2d48dc841a4c97672fed855e4a0fa631aaa1a6abd9ec3294a8e107c"
+    },
+    "examples/LabelFlip/LICENSE": {
+      "source": "LICENSE",
+      "commit": "e123dcc472fd015ccf60e14de30c02092e559af7",
+      "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685"
+    }
+  },
+  "source_hashes": {
+    "network-devices.json": "64f9e0a27e05f3fde7c341c23f22e9f2cef5a5f7591283643982b6b760ec6ab7",
+    "final-snapshot-20261209.json": "2b64a8bfcbd0262e6b5ca32c267f392e0d25e3485d581ac24cfee61444cf32d4",
+    "curves.npz": "afc43b8aa4baaf2e325d48c267aa93c9de2cb2d3a38e98bc87761c12bd658434",
+    "study-results.json": "090b79293a4df253ad397c4222530952e21f4216a0e5ea47fb8291f1824b13dc"
+  },
+  "results": {
+    "devices.csv": "27b9b69db2c71edec14e8c227145ef6b1a41cf6a00beaaca25e3a0066ad053ca",
+    "graph.json": "462a5f4064162124f37734e4687609a985c8a22a87a37dc615147bafa08488d7",
+    "matched_fits.csv": "a1f77a6882ae3b3ae539bd5b7bba4427379f00ea580bfd5dd7763619d4496b50",
+    "rounds.csv": "043b01ac1874d1be945a6ce559c02b2aaa016d12be94f98624dc51f01ac25648",
+    "routing.csv": "a4b94bb14ff64ab46bbefd47ea3339c4b463fab8eea044d57dd13237835d2841"
+  },
+  "matched_study": {
+    "source": "https://github.com/flipcyde101/dEngine",
+    "commit": "c1a07bcd6a39271340c1ff38a47640a450132348",
+    "tree": "0bb57142d861e9329383c523af67de7ff688e466",
+    "protocol": "examples/MoERobustness/followup/protocol.json",
+    "local_file": "matched-protocol.json",
+    "sha256": "914050ace80aab374aac7570f5067484fbb1f60259d9cd89c036d920d0f92ede"
+  }
+}
