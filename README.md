@@ -1,10 +1,14 @@
+![LabelFlip MoE by CydeWork Labs. What the average hid.](docs/cover.webp)
+
 # LabelFlip MoE and digit recognition in dEngine
 
-**Dillon Rodriguez** · Independent research · Version 1.0.0
+**Dillon Rodriguez** · Independent research · Version 1.0.0 · [Zenodo · DOI 10.5281/zenodo.25229899](https://doi.org/10.5281/zenodo.25229899)
 
 What happens when a model sees an image of a 4 labeled as a 9? Can a model that sends each image to one of four specialized blocks, or *experts*, still recognize real 4s?
 
-In one network simulation, the four-expert model recognized **97.1% of real 4s on average**. The most connected participant, the hub, recognized **less than 0.1%**. A dense model that uses the same block for every image showed a similar pattern. The average alone missed the hub’s problem.
+In one network simulation, the four-expert model recognized **97.1% of real 4s on average**. The most connected participant, the hub, recognized **less than 0.1%**. A dense model that uses the same block for every image showed a similar pattern. The average hid a failure at the hub.
+
+All six simulations used seed 123. This exploratory study describes one network setup and cannot establish a general safety advantage for either architecture.
 
 [Recalculate the results](#recalculate-the-results) · [Methods](METHODS.md) · [Source data](results/) · [Citation](CITATION.cff)
 
@@ -70,6 +74,6 @@ The study builds on the [dEngine LabelFlip example](https://github.com/Decentral
 
 **Suggested citation**
 
-Rodriguez, D. (2026). *LabelFlip MoE and digit recognition in dEngine* (Version 1.0.0) [Research software]. [GitHub](https://github.com/flipcyde101/dengine-labelflip-moe). See [CITATION.cff](CITATION.cff) for machine-readable metadata.
+Rodriguez, D. (2026). *LabelFlip MoE and digit recognition in dEngine* (Version 1.0.0) [Research software]. [Zenodo · DOI 10.5281/zenodo.25229899](https://doi.org/10.5281/zenodo.25229899). See [CITATION.cff](CITATION.cff) for machine-readable metadata.
 
 The original code uses the [MIT license](LICENSE). The [reuse guide](REUSE.md) covers the original writing, figures, derived measurements and upstream material. The repository excludes training images, checkpoints, private correspondence and machine logs.
